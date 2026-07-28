@@ -1,7 +1,7 @@
 FROM duplicati/duplicati:2.3.0.4-stable
 ARG DEBIAN_FRONTEND=noninteractive
 
-RUN if ! command -v rclone &> /dev/null; then \
+RUN if ! command -v rclone > /dev/null 2>&1; then \
       apt-get update && apt-get install -y --no-install-recommends \
         curl \
         unzip \
