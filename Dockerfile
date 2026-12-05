@@ -1,4 +1,4 @@
-FROM duplicati/duplicati:2.4.1.0-stable
+FROM duplicati/duplicati:2.4.1.2-stable
 ARG DEBIAN_FRONTEND=noninteractive
 
 RUN if ! command -v rclone > /dev/null 2>&1; then \
